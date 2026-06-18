@@ -64,7 +64,7 @@ class _WorkoutHistoryScreenState extends State<WorkoutHistoryScreen> {
     return ListView.builder(
       padding: const EdgeInsets.all(16),
       itemCount: 5,
-      itemBuilder: (_, __) => Padding(
+      itemBuilder: (context, i) => Padding(
         padding: const EdgeInsets.only(bottom: 12),
         child: const ShimmerBox(height: 90, borderRadius: 12),
       ),
