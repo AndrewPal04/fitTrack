@@ -7,6 +7,7 @@ import '../../models/workout_model.dart';
 import '../../services/auth_service.dart';
 import '../../services/firestore_service.dart';
 import '../../widgets/shimmer_box.dart';
+import '../history/workout_history_screen.dart';
 import '../library/exercise_library_screen.dart';
 import '../log_workout/log_workout_screen.dart';
 import '../profile/profile_screen.dart';
@@ -411,6 +412,19 @@ class _HomeScreenState extends State<HomeScreen> {
               HapticFeedback.lightImpact();
               Navigator.of(context).push(
                 MaterialPageRoute(builder: (_) => const ProgressScreen()),
+              );
+            },
+          ),
+          const SizedBox(width: 12),
+          _buildShortcutCard(
+            context,
+            icon: Icons.history,
+            label: 'History',
+            onTap: () {
+              HapticFeedback.lightImpact();
+              Navigator.of(context).push(
+                MaterialPageRoute(
+                    builder: (_) => const WorkoutHistoryScreen()),
               );
             },
           ),

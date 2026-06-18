@@ -4,7 +4,6 @@ import 'package:provider/provider.dart';
 
 import '../../models/exercise_model.dart';
 import '../../providers/exercise_provider.dart';
-import '../../services/firestore_service.dart';
 import '../../widgets/shimmer_box.dart';
 import 'exercise_detail_screen.dart';
 
@@ -28,7 +27,7 @@ class ExerciseLibraryScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ChangeNotifierProvider(
-      create: (_) => ExerciseProvider(FirestoreService()),
+      create: (_) => ExerciseProvider(),
       child: const _ExerciseLibraryView(),
     );
   }
